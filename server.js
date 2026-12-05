@@ -56,6 +56,6 @@ connection.on("chat", data => {
   }
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log("FADEL WORLD LIVE démarré sur", PORT);
 });
