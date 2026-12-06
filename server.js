@@ -30,7 +30,7 @@ const countries = [
   "rdc", "espagne", "italie"
 ];
 
-const connection = new TikTokLiveConnection(TIKTOK_USERNAME);
+const connection = new TikTokLiveConnection(TIKTOK_USERNAME, {});
 
 connection.connect()
   .then(() => console.log("TikTok LIVE connecté !"))
